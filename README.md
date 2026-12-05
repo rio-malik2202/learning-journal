@@ -23,6 +23,7 @@ around real retail and supply chain problems.
 ## Log
 - 2026-11-30: Day 1. Built a rock paper scissors game (functions, dictionaries,
   user input, if statements, f-strings).
+- 2026-12-05: Finished RPS game (refactoring, nested if, dictionary values, testing).
 
 ## Tools
 Python, Google Colab, GitHub
